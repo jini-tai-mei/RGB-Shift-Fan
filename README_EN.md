@@ -7,6 +7,10 @@
 # RGB-Shift-Fan
 正叶风扇“平移”发光技术开源 | Shifting RGB to the rear frame for 100% airflow.
 
+> **💡 Design Principle (Core Principle)**
+> **“Since a standard pull-fan blocks the light when flipped, move the light source directly to the rear frame.”**
+
+
 ## 📝 Project Notes
 
 1. **About Language**:
@@ -17,20 +21,6 @@
 
 3. **About Other Platforms**:
    The original drafts and updates were first published on Coolapk and CSDN. Full links are provided at the end of this README or in the Issues section. To verify the originality and avoid counterfeit designs, feel free to cross-check the timestamps across these platforms.
-
-> **💡 Design Principle (Core Principle)**
-> **“Since a standard pull-fan blocks the light when flipped, move the light source directly to the rear frame.”**
-
-## 📝 Project Notes
-
-1. **About Language**:
-   The project lead’s native language is Chinese. The English README was generated with the assistance of translation tools. Please excuse any inaccuracies in terminology or unclear phrasing, and feel free to submit a PR to correct them.
-
-2. **About Open-Source Licensing**:
-   This project is fully open-source under the MIT License. DIY projects, modifications, and commercial mass production of any kind are welcome, but please be sure to comply with the license and retain the original author’s attribution.
-
-3. **About Other Platforms**:
-   The original manuscript and updates were first published on KuAn and CSDN; see the end of this post or the comments section for the full links. Projects with the same name or fan-made versions may exist across the web; please verify authenticity.
    👉 **📖 Complete Chinese Technical Analysis (CSDN)**: [【Open-Source Hardware】“Translation” Lighting Technology for Forward-Curved Fans](https://blog.csdn.net/2501_93233255/article/details/171556214)
 
 ## 📖 Project Background (The Problem)
