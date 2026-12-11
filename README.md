@@ -33,13 +33,6 @@
 * 🛡️ **绝对结构安全**：完美避开电机支架的高震动受力区，杜绝共振形变与断轴风险。
 * 💰 **极低量产成本**：量产零售价可压至几十元，让玩家用最便宜的价格享受顶级体验。
 
-## 🎨 设计手稿 (Design Draft)
-<img width="1800" height="4000" alt="IMG_20261107_220312" src="https://github.com/user-attachments/assets/c8a01d0f-62ea-4b03-b979-e6412c9bee3a" />
-<img width="1800" height="4000" alt="IMG_20261113_204413" src="https://github.com/user-attachments/assets/ffce614c-ba70-4c6d-8eec-9dab0c8283fd" />
-
-*⚠️ **免责声明 (Disclaimer)**：此 3D 渲染图/手绘图仅供直观展示“平移”理论的结构逻辑，未经任何流体力学测试与物理打样验证。本人并非专业建模师，强烈不建议任何人直接基于此图进行实物开模，若您执意尝试导致硬件损坏，本人概不负责。*
-
----
 
 ## 🌐 关于发布平台与个人官网 (About the Author & Platform)
 
@@ -50,7 +43,13 @@
 
 *(注：个人官网及演示站均为纯原生 HTML+CSS 手搓，无 JavaScript，极速加载且安全。)*
 
----
+
+## 🎨 设计手稿 (Design Draft)
+<img width="1800" height="4000" alt="IMG_20261107_220312" src="https://github.com/user-attachments/assets/c8a01d0f-62ea-4b03-b979-e6412c9bee3a" />
+<img width="1800" height="4000" alt="IMG_20261113_204413" src="https://github.com/user-attachments/assets/ffce614c-ba70-4c6d-8eec-9dab0c8283fd" />
+
+*⚠️ **免责声明 (Disclaimer)**：此 3D 渲染图/手绘图仅供直观展示“平移”理论的结构逻辑，未经任何流体力学测试与物理打样验证。本人并非专业建模师，强烈不建议任何人直接基于此图进行实物开模，若您执意尝试导致硬件损坏，本人概不负责。*
+
 
 ## 📝 项目声明 (Notes)
 
