@@ -12,18 +12,6 @@
 > *(Since a standard pull-fan hides the RGB when flipped, shift the light to the rear frame.)*
 
 
-## 📝 项目声明 (Notes)
-
-1. **关于语言与表达 (About Language)**：
-   本项目主理人母语为中文。英文 README 由翻译工具辅助生成，如有术语不准确或表述不清之处，敬请谅解，欢迎提交 PR 指正。
-
-2. **关于开源授权 (License)**：
-   本项目已采用 MIT 协议完全开源。欢迎任何形式的 DIY、修改及商业量产，但请务必遵守协议保留原作者署名。
-
-3. **关于其他平台 (Other Platforms)**：
-   首发手稿及动态在酷安与 CSDN，完整链接见文末或评论区。全网同名/同人，欢迎查证防伪。
-   👉 **📖 完整中文技术解析 (CSDN)**：[【开源硬件】正叶风扇“平移”发光技术](https://blog.csdn.net/2501_93233255/article/details/171556214)
-
 ## 📖 项目背景 (The Problem)
 
 在 PC DIY 领域，玩家为了机箱底部或侧面的进风，经常面临两难选择：
@@ -50,3 +38,15 @@
 <img width="1800" height="4000" alt="IMG_20261113_204413" src="https://github.com/user-attachments/assets/ffce614c-ba70-4c6d-8eec-9dab0c8283fd" />
 
 *⚠️ **免责声明 (Disclaimer)**：此 3D 渲染图/手绘图仅供直观展示“平移”理论的结构逻辑，未经任何流体力学测试与物理打样验证。本人并非专业建模师，强烈不建议任何人直接基于此图进行实物开模，若您执意尝试导致硬件损坏，本人概不负责。*
+
+
+## 📝 项目声明 (Notes)
+
+1. **关于语言与表达 (About Language)**：
+   本项目主理人母语为中文。英文 README 由翻译工具辅助生成，如有术语不准确或表述不清之处，敬请谅解，欢迎提交 PR 指正。
+
+2. **关于开源授权 (License)**：
+   本项目已采用 MIT 协议完全开源。欢迎任何形式的 DIY、修改及商业量产，但请务必遵守协议保留原作者署名。
+
+3. **关于其他平台 (Other Platforms)**：
+   首发手稿及动态在酷安与 CSDN，完整链接见文末或评论区。全网同名/同人，欢迎查证防伪。
