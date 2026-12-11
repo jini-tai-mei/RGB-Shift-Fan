@@ -39,6 +39,18 @@
 
 *⚠️ **免责声明 (Disclaimer)**：此 3D 渲染图/手绘图仅供直观展示“平移”理论的结构逻辑，未经任何流体力学测试与物理打样验证。本人并非专业建模师，强烈不建议任何人直接基于此图进行实物开模，若您执意尝试导致硬件损坏，本人概不负责。*
 
+---
+
+## 🌐 关于发布平台与个人官网 (About the Author & Platform)
+
+*   💻 **作者个人主页 / Author's Website**：[https://jini-tai-mei.com](https://jini-tai-mei.com)
+*   🌪️ **本项目独立演示站 / Live Demo**：[https://rgb-shift-fan.jini-tai-mei.com](https://rgb-shift-fan.jini-tai-mei.com)
+*   📖 **CSDN 技术解析**：[【开源硬件】正叶风扇“平移”发光技术](https://blog.csdn.net/2501_93233255/article/details/171556214)
+*   📱 **酷安首发动态**：*一些小想法*
+
+*(注：个人官网及演示站均为纯原生 HTML+CSS 手搓，无 JavaScript，极速加载且安全。)*
+
+---
 
 ## 📝 项目声明 (Notes)
 
