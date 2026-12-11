@@ -44,8 +44,15 @@
 *(注：个人官网及演示站均为纯原生 HTML+CSS 手搓，无 JavaScript，极速加载且安全。)*
 
 
-## 🎨 设计手稿 (Design Draft)
+## 🎨 概念演示与设计手稿 (Media & Design Draft)
+
+> 🎥 **概念视频设想 (AI-Generated Video Concept)**
+> *(筹备中：计划使用 AI 生成一段直观展示“光源平移”工作原理的演示视频，敬请期待。)*
+
+**初版手绘原稿：**
 <img width="1800" height="4000" alt="IMG_20261107_220312" src="https://github.com/user-attachments/assets/c8a01d0f-62ea-4b03-b979-e6412c9bee3a" />
+
+**2.0版 核心结构图解：**
 <img width="1800" height="4000" alt="IMG_20261113_204413" src="https://github.com/user-attachments/assets/ffce614c-ba70-4c6d-8eec-9dab0c8283fd" />
 
 *⚠️ **免责声明 (Disclaimer)**：此 3D 渲染图/手绘图仅供直观展示“平移”理论的结构逻辑，未经任何流体力学测试与物理打样验证。本人并非专业建模师，强烈不建议任何人直接基于此图进行实物开模，若您执意尝试导致硬件损坏，本人概不负责。*
