@@ -11,7 +11,9 @@
 > **“既然正叶风扇翻装后无法透光，那就将光源直接移至背面外框。”**
 > *(Since a standard pull-fan hides the RGB when flipped, shift the light to the rear frame.)*
 
-⚠️ **注意：本项目目前处于纯概念构思阶段（Concept Only），不包含现成的 3D 打印或开模文件。欢迎有大神能根据概念图把它做出来。**&#8203;
+
+⚠️ **注意：本项目目前处于纯概念构思阶段（Concept Only），不包含现成的 3D 打印或开模文件。欢迎有大神能根据概念图把它做出来。**
+
 > *Note: This project is a pure concept (Concept Only). No ready-to-3D-print or tooling files are included. Big respect to anyone who can build it from the concept sketches.*
 
 ## 📖 项目背景 (The Problem)
