@@ -54,7 +54,6 @@ This design utilizes a minimalist **“translation”** approach without alterin
 **Side view of the “spatial translation” physics:**
 <img width="1253" height="577" alt="Recording 2026-12-12 at 09:51:08" src="https://github.com/user-attachments/assets/ad7a3144-9113-44de-b21d-caea7f68ca88" />
 
-
 **Original Hand-Drawn Sketch:**
 <img width="1800" height="4000" alt="IMG_20261107_220312" src="https://github.com/user-attachments/assets/c8a01d0f-62ea-4b03-b979-e6412c9bee3a" />
 
