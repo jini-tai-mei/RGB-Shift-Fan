@@ -5,7 +5,7 @@
 **[🇬🇧 English](README_EN.md) | [🇨🇳 简体中文](README.md)**
 
 # RGB-Shift-Fan
-Open-Source “Shift” Lighting Technology for Forward-Curved Fans | Shifting RGB to the rear frame for 100% airflow.
+正叶风扇“平移”发光技术开源 | Shifting RGB to the rear frame for 100% airflow.
 
 > **💡 Core Principle**
 > **“Since a standard forward-curved fan blocks the light when flipped, shift the light source directly to the rear frame.”**
@@ -39,7 +39,7 @@ This design utilizes a minimalist **“translation”** approach without alterin
 *   💻 **Author’s Website**: [https://jini-tai-mei.com](https://jini-tai-mei.com)
 *   🌪️ **Live Demo for This Project**: [https://rgb-shift-fan.jini-tai-mei.com](https://rgb-shift-fan.jini-tai-mei.com)
 *   📖 **CSDN Technical Analysis**: [【Open-Source Hardware】“Translation” Lighting Technology for Forward-Curved Fans](https://blog.csdn.net/2501_93233255/article/details/171556214)
-*   📱 **First Post on Coolapk**: *Username: Some Little Ideas*, [Original Official Post (Scan the QR code in the app to view)](https://www.coolapk.com/feed/74918696) · [Read directly on the web (alternate mirror)](https://coolapk-desktop-latest.onrender.com/feed/74918696?scrollTo=top)
+*   📱 **First Post on Coolapk**: *Username: 一些小想法*, [Original Official Post (Scan the QR code in the app to view)](https://www.coolapk.com/feed/74918696) · [Read directly on the web (alternate mirror)](https://coolapk-desktop-latest.onrender.com/feed/74918696?scrollTo=top)
 *   🎥 **Bilibili Concept Demo Video**: [Since the front panel can’t see the light when flipped over, let’s move the light to the back [Open-Source Hardware]](https://www.bilibili.com/video/BV1bWCozKENB/)
 
 *(Note: Both my personal website and the demo site are built entirely from scratch using native HTML+CSS, with no JavaScript, ensuring ultra-fast loading and security.)*
