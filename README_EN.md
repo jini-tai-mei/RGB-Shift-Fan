@@ -70,7 +70,7 @@ This design utilizes a minimalist **“translation”** approach without alterin
    The text and hand-drawn drafts of this project are released under the MIT License — sharing, studying, modification, and commercial derivatives are all welcome, with the original author's attribution retained.
    *Note: only pure concepts and hand-drawn sketches are published at this stage. No engineering files ready for 3D printing or tooling are included; any physical implementation requires the implementer's own structural design and verification.*
    
-4. **About Other Platforms**:
+3. **About Other Platforms**:
    The original draft and updates were first published on Coolapk and CSDN; see the end of this post or the comments section for the full links. If you find projects with the same name or fan-made versions elsewhere, please verify their authenticity.
 
 ⚠️ **Note: This project is currently in the pure concept stage (Concept Only) and does not include any ready-to-3D-print or tooling files. We’d love to see any experts bring this to life based on the concept sketches.**
