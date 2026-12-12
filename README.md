@@ -48,7 +48,11 @@
 ## 🎨 概念演示与设计手稿 (Media & Design Draft)
 
 > 🎥 **概念视频设想 (AI-Generated Video Concept)**
-> *(筹备中：计划使用 AI 生成一段直观展示“光源平移”工作原理的演示视频，敬请期待。)*
+> *(由于本人不具备 3D 动画制作能力，此演示采用 Windows 画图软件手工录屏。机位锁死，仅有光源平移，直观展示物理逻辑。)*
+> 
+> **“空间平移”物理侧视图：**
+> <img width="1253" height="577" alt="Recording 2026-12-12 at 09 51 08" src="https://github.com/user-attachments/assets/ad7a3144-9113-44de-b21d-caea7f68ca88" />
+
 
 **初版手绘原稿：**
 <img width="1800" height="4000" alt="IMG_20261107_220312" src="https://github.com/user-attachments/assets/c8a01d0f-62ea-4b03-b979-e6412c9bee3a" />
