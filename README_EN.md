@@ -45,7 +45,7 @@ This design utilizes a minimalist **“translation”** approach without alterin
 
 ## 🎨 Concept Demo and Design Sketches (Media & Design Draft)
 
-> 🎥 **Concept Video Concept (Hand-drawn Concept Animation)**
+> 🎥 **Video Concept (Hand-drawn Concept Animation)**
 >
 > *(Since I lack 3D animation skills, this demonstration uses a screen recording from Windows Paint. The camera angle is fixed, with only the light source moving, to intuitively illustrate the physical logic.)*
 
