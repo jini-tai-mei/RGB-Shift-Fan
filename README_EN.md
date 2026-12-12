@@ -9,8 +9,6 @@
 
 > **💡 Core Principle**
 > **“Since a standard forward-curved fan blocks the light when flipped, shift the light source directly to the rear frame.”**
-> *(Since a standard pull-fan hides the RGB when flipped, shift the light to the rear frame.)*
-
 
 ## 📖 Project Background (The Problem)
 
@@ -69,9 +67,10 @@ This design utilizes a minimalist **“translation”** approach without alterin
    The project lead’s native language is Chinese. The English README was generated with the assistance of translation tools. Please excuse any inaccuracies in terminology or unclear phrasing, and feel free to submit a PR to correct them.
 
 2. **About Open-Source Licensing**:
-   This project is fully open-source under the MIT License. DIY projects, modifications, and commercial mass production of any kind are welcome, but please be sure to comply with the license and retain the original author’s attribution.
-
-3. **About Other Platforms**:
+   The text and hand-drawn drafts of this project are released under the MIT License — sharing, studying, modification, and commercial derivatives are all welcome, with the original author's attribution retained.
+   *Note: only pure concepts and hand-drawn sketches are published at this stage. No engineering files ready for 3D printing or tooling are included; any physical implementation requires the implementer's own structural design and verification.*
+   
+4. **About Other Platforms**:
    The original draft and updates were first published on Coolapk and CSDN; see the end of this post or the comments section for the full links. If you find projects with the same name or fan-made versions elsewhere, please verify their authenticity.
 
 ⚠️ **Note: This project is currently in the pure concept stage (Concept Only) and does not include any ready-to-3D-print or tooling files. We’d love to see any experts bring this to life based on the concept sketches.**
