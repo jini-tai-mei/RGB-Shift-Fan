@@ -12,10 +12,6 @@
 > *(Since a standard pull-fan hides the RGB when flipped, shift the light to the rear frame.)*
 
 
-⚠️ **注意：本项目目前处于纯概念构思阶段（Concept Only），不包含现成的 3D 打印或开模文件。欢迎有大神能根据概念图把它做出来。**
-
-> *Note: This project is a pure concept (Concept Only). No ready-to-3D-print or tooling files are included. Big respect to anyone who can build it from the concept sketches.*
-
 ## 📖 项目背景 (The Problem)
 
 在 PC DIY 领域，玩家为了机箱底部或侧面的进风，经常面临两难选择：
@@ -78,3 +74,6 @@
 
 3. **关于其他平台 (Other Platforms)**：
    首发手稿及动态在酷安与 CSDN，完整链接见文末或评论区。全网同名/同人，欢迎查证防伪。
+
+⚠️ **注意：本项目目前处于纯概念构思阶段（Concept Only），不包含现成的 3D 打印或开模文件。欢迎有大神能根据概念图把它做出来。**
+> *Note: This project is a pure concept (Concept Only). No ready-to-3D-print or tooling files are included. Big respect to anyone who can build it from the concept sketches.*   
