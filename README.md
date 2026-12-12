@@ -49,9 +49,9 @@
 
 > 🎥 **概念视频设想 (AI-Generated Video Concept)**
 > *(由于本人不具备 3D 动画制作能力，此演示采用 Windows 画图软件手工录屏。机位锁死，仅有光源平移，直观展示物理逻辑。)*
-> 
-> **“空间平移”物理侧视图：**
-> <img width="1253" height="577" alt="Recording 2026-12-12 at 09 51 08" src="https://github.com/user-attachments/assets/ad7a3144-9113-44de-b21d-caea7f68ca88" />
+
+**“空间平移”物理侧视图：**
+<img width="1253" height="577" alt="Recording 2026-12-12 at 09 51 08" src="https://github.com/user-attachments/assets/ad7a3144-9113-44de-b21d-caea7f68ca88" />
 
 
 **初版手绘原稿：**
