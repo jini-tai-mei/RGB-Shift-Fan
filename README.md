@@ -39,7 +39,7 @@
 *   💻 **作者个人主页 / Author's Website**：[https://jini-tai-mei.com](https://jini-tai-mei.com)
 *   🌪️ **本项目独立演示站 / Live Demo**：[https://rgb-shift-fan.jini-tai-mei.com](https://rgb-shift-fan.jini-tai-mei.com)
 *   📖 **CSDN 技术解析**：[【开源硬件】正叶风扇“平移”发光技术](https://blog.csdn.net/2501_93233255/article/details/171556214)
-*   📱 **酷安首发动态**：*用户名：一些小想法*，[点击这里查看详情](https://coolapk-desktop-latest.onrender.com/feed/74918696?scrollTo=top)
+*   📱 **酷安首发动态**：*用户名：一些小想法*，[官方原帖（App 扫码查看）](https://www.coolapk.com/feed/74918696) · [网页直接阅读（备用镜像）](https://coolapk-desktop-latest.onrender.com/feed/74918696?scrollTo=top)
 *   🎥 **B站概念演示视频**：[既然正叶翻过来看不到光，那就把光移到背面去【开源硬件】](https://www.bilibili.com/video/BV1bWCozKENB/)
 
 *(注：个人官网及演示站均为纯原生 HTML+CSS 手搓，无 JavaScript，极速加载且安全。)*
