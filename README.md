@@ -7,7 +7,7 @@
 # RGB-Shift-Fan
 正叶风扇“平移”发光技术开源 | Shifting RGB to the rear frame for 100% airflow.
 
-> **💡 设计原则 (Core Principle)**
+**💡 设计原则 (Core Principle)**
 > **“既然正叶风扇翻装后无法透光，那就将光源直接移至背面外框。”**
 > *(Since a standard pull-fan hides the RGB when flipped, shift the light to the rear frame.)*
 
@@ -63,6 +63,23 @@
 
 *⚠️ **免责声明 (Disclaimer)**：此 3D 渲染图/手绘图仅供直观展示“平移”理论的结构逻辑，未经任何流体力学测试与物理打样验证。本人并非专业建模师，强烈不建议任何人直接基于此图进行实物开模，若您执意尝试导致硬件损坏，本人概不负责。*
 
+
+## 🛠️ V2.0 进度说明与合作招募 (V2.0 Progress & Collaboration)
+
+坦白讲，目前推进受限：本人暂无剪辑/建模基础，加上设备只有一台压榨到极限的 N100（12GB 内存），Fusion 360 渲染和视频导出都慢得物理级离谱。
+
+但我正在筹备 V2.0，需要时间。如果有在 **3D 建模、渲染、剪辑、特效** 等相关领域精通的大佬，愿意合作，非常欢迎。
+
+先声明：本项目纯为爱发电，**没有钱财酬劳**。我不是全能的人，但总有人对某个领域精通。
+
+**合作方式**：
+- 在 GitHub 提交 [Issue](https://github.com/jini-tai-mei/RGB-Shift-Fan/issues)
+- 发送 B 站私信 [基泥苔煤小老鼠](https://space.bilibili.com/2106449418)
+- 在 B 站视频评论区留言 [既然正叶翻过来看不到光，那就把光移到背面去【开源硬件】](https://www.bilibili.com/video/BV1bWCozKENB)
+
+所有参与贡献的人，我都会永远写在 GitHub 的 `README.md` 里。
+
+> 探索 → 理解 → 创新，开源不设门槛，但求志同道合。
 
 ## 📝 项目声明 (Notes)
 
